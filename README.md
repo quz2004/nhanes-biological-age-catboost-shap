@@ -10,7 +10,7 @@ The analysis dataset, summary spreadsheet, and supplementary tables and figures 
 
 ## Code provenance and licensing
 
-The supplied archive's original README is preserved in [code/ORIGINAL-README.md](code/ORIGINAL-README.md). It attributes this work to `cck197/ml-bio-age` and describes GPL-3.0 licensing, but the referenced upstream repository could not be accessed and the supplied archive contained no project LICENSE file. The authors need to verify provenance, retain all required copyright notices, and establish a valid open-source license before the journal's code-licensing requirement can be considered met. No license is being asserted here.
+The code is provided under the [GNU General Public License, version 3](LICENSE), consistent with the supplied archive's [original README](code/ORIGINAL-README.md) and package metadata. That README attributes the work to `cck197/ml-bio-age`; the referenced upstream repository could not be accessed, and the supplied archive did not include its stated LICENSE file. Original upstream copyright notices and provenance still need verification.
 
 ## Citation
 
