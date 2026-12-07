@@ -1,0 +1,18 @@
+# Pinned to match the versions recorded in the original notebooks (Dec 2024, Python 3.10.2)
+# Install with: pip install -r requirements.txt
+
+catboost==1.2.2
+xgboost==1.7.4
+pandas>=2.0,<2.2
+numpy
+scikit-learn
+scipy
+seaborn
+matplotlib
+shap
+eli5
+category_encoders
+waterfallcharts
+xport
+requests
+joblib

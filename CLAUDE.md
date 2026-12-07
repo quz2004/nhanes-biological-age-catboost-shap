@@ -1,0 +1,7 @@
+# Project working instructions
+
+This folder contains the research manuscript and associated materials. The main agent acts as orchestrator and delegates independent, inexpensive tasks (such as reading and summarizing files, testing, downloading or uploading, and collecting repository information) to parallel Luna subagents when available. Give each editing agent clear file ownership; coordinate shared work and review its results. If Luna is unavailable or cannot be used under the active model-routing constraints, disclose that limitation and do not silently substitute another model. Use the main agent or another model as appropriate to continue authorized work.
+
+Preserve scientific accuracy and the original submitted manuscript. Distinguish verified results from assumptions and outstanding coauthor work. Do not invent DOIs, licenses, datasets, analyses, or completed validations. Check data provenance, privacy, rights, and journal requirements before public release.
+
+Keep version control lean: include critical papers, source code, and metadata describing data and access; do not commit large data files, environments, generated outputs, or models that embed participant records. Use a separate repository from the parent notebooks repository, inspect staged files and sizes before committing, and do not disturb unrelated work. Maintain a clear report of actions, verification, and remaining work.

@@ -1,0 +1,14 @@
+.DS_Store
+~$*
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv*/
+venv/
+code/data/
+code/Trained_Models/
+*.pkl
+*.joblib
+*.dat
+*.XPT
+*.xpt
