@@ -1,10 +1,12 @@
 # Clinically interpretable biological age estimation with CatBoost and SHAP
 
-Research materials associated with *Clinically Interpretable Biological Age Estimation Using CatBoost and SHAP with Continuous and Categorical Features from NHANES*, by Yanni Sun, Zheng Qu, Kevin Ren, and Zhanglin Lin Cui. The submitted manuscript is in `paper/`; analysis notebooks and Python modules are in `code/`.
+This repository contains the manuscript, analysis code, and data documentation accompanying *Clinically Interpretable Biological Age Estimation Using CatBoost and SHAP with Continuous and Categorical Features from NHANES*, by Yanni Sun, Zheng Qu, Kevin Ren, and Zhanglin Lin Cui, submitted to F1000Research. The manuscript is in `paper/`, analysis notebooks and Python modules are in `code/`, and data provenance and checksums are in `data/`.
 
-## Current status
+## Data and analysis
 
-This is a preliminary source deposit, not yet a complete reproducibility package. Notebook outputs were removed, and datasets, trained models, and large generated files are excluded. See [data/README.md](data/README.md) for original data provenance, checksums, expected paths, missing model inputs and important reproducibility limitations. The final analysis dataset, figure/table source data, supplementary materials, data dictionary, and versioned DOI archive remain to be deposited and verified. The full workflow has not been reproduced from this repository.
+The repository documents the NHANES inputs and analysis workflow. To keep it compact, datasets, trained models, and large generated files are not stored here, and saved notebook outputs have been removed. See [data/README.md](data/README.md) for data provenance, checksums, expected input paths, and information about the model files needed for figure generation.
+
+The final analysis dataset, figure and table source data, supplementary materials, and data dictionary are awaiting a verified deposit. A versioned DOI archive is also pending, and the full workflow has not yet been reproduced from this repository.
 
 ## Code provenance and licensing
 
