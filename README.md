@@ -14,4 +14,4 @@ The supplied archive's original README is preserved in [code/ORIGINAL-README.md]
 
 ## Citation
 
-A version-specific DOI and citation will be added after the authors verify and archive a release. NHANES data are from the [U.S. National Center for Health Statistics](https://wwwn.cdc.gov/nchs/nhanes/).
+The analysis code and manuscript materials in release v1.0.0 are archived at [https://doi.org/10.5281/zenodo.24953778](https://doi.org/10.5281/zenodo.24953778), corresponding to commit `4684c92`. The associated data and supplementary materials are archived at [https://doi.org/10.5281/zenodo.24953587](https://doi.org/10.5281/zenodo.24953587). NHANES data are from the [U.S. National Center for Health Statistics](https://wwwn.cdc.gov/nchs/nhanes/).
