@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this repository and its archived release when using the analysis code."
+title: "Clinically interpretable biological age estimation using CatBoost and SHAP: analysis code"
+authors:
+  - family-names: Sun
+    given-names: Yanni
+  - family-names: Qu
+    given-names: Zheng
+  - family-names: Ren
+    given-names: Kevin
+  - family-names: Cui
+    given-names: Zhanglin Lin
+repository-code: "https://github.com/quz2004/nhanes-biological-age-catboost-shap"

@@ -6,7 +6,7 @@ This repository contains the manuscript, analysis code, and data documentation a
 
 The repository documents the NHANES inputs and analysis workflow. To keep it compact, datasets, trained models, and large generated files are not stored here, and saved notebook outputs have been removed. See [data/README.md](data/README.md) for data provenance, checksums, expected input paths, and information about the model files needed for figure generation.
 
-The final analysis dataset, figure and table source data, supplementary materials, and data dictionary are awaiting a verified deposit. A versioned DOI archive is also pending, and the full workflow has not yet been reproduced from this repository.
+The analysis dataset, summary spreadsheet, and supplementary tables and figures are available in the [Zenodo data deposit](https://doi.org/10.5281/zenodo.24953587). Supplementary Table S1 describes the variables. A complete set of tabular values underlying all figures has not been identified, and the full workflow has not yet been reproduced from this repository.
 
 ## Code provenance and licensing
 
